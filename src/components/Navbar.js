@@ -1,5 +1,5 @@
 import React,{useState} from 'react'
-// import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,9 +30,9 @@ export default function Navbar() {
         </button>
         <div className={`sm:block ${isOpen ? 'block' : 'hidden'} sm:col-span-6 col-span-12 p-4 bg-gray-700 sm:bg-gray-800  rounded`}>
           <ul className="flex sm:flex-row sm:space-x-10 flex-col space-y-2 sm:space-y-0">
-            {/* <li><Link to="/" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>Home</Link></li> */}
-            <li><a href="/" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>Home</a></li>
-            {/* <li><Link to="/about" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>About</Link></li> */}
+            <li><Link to="/" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>Home</Link></li>
+            {/* <li><a href="/" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>Home</a></li> */}
+            <li><Link to="/about" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>About</Link></li>
           </ul>
         </div>
       </nav>
