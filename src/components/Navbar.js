@@ -35,6 +35,9 @@ export default function Navbar() {
             <li><Link to="/about" className="text-gray-300 hover:text-white" onClick={handleLinkClick}>About</Link></li>
           </ul>
         </div>
+        {/* <div className="col-span-12 sm:col-span-6 text-right">
+          <input type='switch' className='text-white'/>
+        </div> */}
       </nav>
     </div>
   )
